@@ -80,7 +80,7 @@ jobs:
 
       - name: Create Pull Request
         if: steps.changes.outputs.changes == 'true' && matrix.python-version == '3.10'
-        uses: peter-evans/create-pull-request@v5
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: 'chore: update Python ML dependencies'
